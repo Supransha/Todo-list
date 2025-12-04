@@ -1,0 +1,152 @@
+/* ===== Global Reset ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background: linear-gradient(135deg, #9eb898, #b7d4b0);
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #2f3b29;
+}
+
+/* ===== Title ===== */
+h2 {
+  font-size: 30px;
+  margin-bottom: 20px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  color: #2d412d;
+}
+
+/* ===== Input Section ===== */
+#taskInput {
+  width: 260px;
+  height: 38px;
+  padding: 0 14px;
+  border-radius: 12px;
+  border: 2px solid #4a6f4f;
+  outline: none;
+  transition: 0.3s ease;
+  font-size: 15px;
+  background: rgba(255, 255, 255, 0.9);
+}
+
+#taskInput:focus {
+  border-color: #2f5138;
+  box-shadow: 0 0 6px rgba(20, 60, 20, 0.4);
+}
+
+#addBtn {
+  cursor: pointer;
+  height: 38px;
+  padding: 0 20px;
+  margin-left: 6px;
+  border-radius: 12px;
+  background: #365e37;
+  color: white;
+  border: none;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+#addBtn:hover {
+  background: #284a2a;
+  transform: translateY(-2px);
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.25);
+}
+
+#addBtn:active {
+  transform: translateY(0);
+  box-shadow: none;
+}
+
+/* ===== Task Container ===== */
+#taskBox {
+  margin-top: 25px;
+  width: 350px;
+  max-width: 100%;
+}
+
+/* ===== Task Item ===== */
+.taskItem {
+  background: #fefefe;
+  padding: 14px;
+  margin-bottom: 12px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-left: 6px solid #4d7e4d;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+  transition: 0.3s ease;
+}
+
+.taskItem:hover {
+  transform: scale(1.02);
+}
+
+/* Task Text */
+.taskItem p {
+  flex: 1;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #777;
+  opacity: 0.7;
+}
+
+/* ===== Buttons ===== */
+button {
+  cursor: pointer;
+  height: 28px;
+  border: none;
+  border-radius: 8px;
+  padding: 0 12px;
+  color: white;
+  font-size: 13px;
+  font-weight: 500;
+  transition: 0.3s ease;
+}
+
+/* Edit Button */
+#editBth {
+  background-color: #3c7a3f;
+}
+
+#editBth:hover {
+  background-color: #2e5c30;
+}
+
+/* Delete Button */
+#deleteBth {
+  background-color: #d26d6d;
+}
+
+#deleteBth:hover {
+  background-color: #c03434;
+}
+
+/* Cursor Pointer Class */
+.point {
+  cursor: pointer;
+}
+
+/* Input placeholder */
+::placeholder {
+  color: #666;
+}
+
+/* Smooth transition for all items */
+.taskItem, button, input {
+  transition: all 0.25s ease-in-out;
+}
